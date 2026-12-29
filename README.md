@@ -9,3 +9,6 @@ All of my AICT lab tasks of my very first semester
 **Fourth lab task:** https://drive.google.com/file/d/1tmG1DbZYUDDpWu_vCTbOpHkUWMMTyc0p/view?usp=sharing  
 
 **Fifth lab task:** https://drive.google.com/file/d/10-3wlxHeZm80FKS-8OEXxq6-_1rH8D8Q/view?usp=sharing  
+
+**Sixth lab task:** https://drive.google.com/file/d/1q1YHGxEpKIgtikkfsrl8xtOaorToJV4r/view?usp=sharing  
+  
