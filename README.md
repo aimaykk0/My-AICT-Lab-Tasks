@@ -1,3 +1,3 @@
 # My-AICT-Lab-Tasks
 All of my AICT lab tasks of my very first semester
-First lab task https: 
+First lab task: https://docs.google.com/document/d/1zoebwYAtSOtp3tv65S_8ufDeuLfK7GZA/edit?usp=sharing&ouid=107305779134475929866&rtpof=true&sd=true
